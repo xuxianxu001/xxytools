@@ -12,4 +12,4 @@ A lightweight personal Python module by xuxianxu001.
 2. Convert file formats (only text-like files such as txt).
 3. Chat with a chatbot (hard-coded if-statements, not AI).
 
-Official site: （待补）
+Official site: xxytools.pages.dev
